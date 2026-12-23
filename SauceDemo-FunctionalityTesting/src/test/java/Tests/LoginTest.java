@@ -191,7 +191,7 @@ public class LoginTest extends BaseTest {
     public void logInWithEmptyPasswordField() {
 
         // Unosimo ispravno korisničko ime
-        loginPage.inputValidUserName("standardUSer");
+       loginPage.inputValidUserName("standard_user");
 
         // Ostavljamo prazno polje za lozinku
         loginPage.emptyPasswordField();
